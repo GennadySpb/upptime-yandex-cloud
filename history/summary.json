@@ -4,17 +4,17 @@
     "url": "https://console.cloud.yandex.ru",
     "icon": "https://icons.duckduckgo.com/ip3/console.cloud.yandex.ru.ico",
     "slug": "yandex-cloud-console",
-    "status": "down",
-    "uptime": "74.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "up",
+    "uptime": "74.56%",
+    "uptimeDay": "86.72%",
+    "uptimeWeek": "98.10%",
     "uptimeMonth": "63.63%",
     "uptimeYear": "59.71%",
-    "time": 2958,
-    "timeDay": 2915,
+    "time": 2959,
+    "timeDay": 2796,
     "timeWeek": 2677,
-    "timeMonth": 2921,
-    "timeYear": 2948,
+    "timeMonth": 2910,
+    "timeYear": 2947,
     "dailyMinutesDown": {
       "2026-04-24": 623,
       "2026-04-23": 1440,
@@ -169,7 +169,8 @@
       "2026-11-23": 1440,
       "2026-11-22": 1440,
       "2026-11-21": 1440,
-      "2026-11-20": 372
+      "2026-11-20": 372,
+      "2026-12-26": 191
     }
   },
   {
